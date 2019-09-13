@@ -10,6 +10,7 @@ For copyright reasons the full standards document can not be put here. We want a
 
 
 ## Continuous integration
+Setting up Travis: https://help.github.com/en/enterprise/2.17/admin/developer-workflow/continuous-integration-using-travis-ci
 
 > The prequisite is to create a continuous integration step. Software like travis works. You can see the stepup here:
 >  https://github.com/NeTEx-CEN/NeTEx/blob/master/.travis.yml
