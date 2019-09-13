@@ -15,6 +15,9 @@ There are two possibilities:
 # Preparing a push-request
 https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwjIoLratc7kAhXjwAIHHaHpCfMQFjACegQIDBAG&url=https%3A%2F%2Fyangsu.github.io%2Fpull-request-tutorial%2F&usg=AOvVaw1pytuwEHL23Reyvoml2r6f
 
+# Process for the integration of a pull request
+The different members of the SIRI subgroup will vote on the pull request. If necessary an update must be provided by the author. This can also concern the issue in the documentation.
+
 # Keeping the documentation and the xsd in sync
 For copyright reasons the full standards document can not be put here. We want all changes in the XSD also to be in the document at the same time.
 ## Continuous integration
