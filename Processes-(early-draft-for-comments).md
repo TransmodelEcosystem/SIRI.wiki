@@ -3,12 +3,20 @@ There are two possibilities:
 * Textual with an issue
 * Full formalized xsd change with pull request
 
-# Keeping the documentation and the xsd in sync
-For copyright reasons the full standards document can not be put here. We want all changes in the XSD also to be in the document at the same time.
+
 
 # How to prepare a change request
+* Make sure to check, that the change is not already in our issue pipeline
+* Preferably we would like to get a full pull request that also works on the examples from you
+* Only pack one change in one pull request
+* Open an issue, if you only can describe the problem. Also here a proposal for the solution is prefered. Sometimes an issue needs to be discussed in an early stage, then also an issue is the right way to start the conversation.
+* As we need to synchronize the documentation with the xsd, we certainly need an issue for that anyhow. Reference the pull request.
 
+# Preparing a push-request
+https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwjIoLratc7kAhXjwAIHHaHpCfMQFjACegQIDBAG&url=https%3A%2F%2Fyangsu.github.io%2Fpull-request-tutorial%2F&usg=AOvVaw1pytuwEHL23Reyvoml2r6f
 
+# Keeping the documentation and the xsd in sync
+For copyright reasons the full standards document can not be put here. We want all changes in the XSD also to be in the document at the same time.
 ## Continuous integration
 Setting up Travis: https://help.github.com/en/enterprise/2.17/admin/developer-workflow/continuous-integration-using-travis-ci
 
