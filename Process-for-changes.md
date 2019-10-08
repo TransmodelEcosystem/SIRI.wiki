@@ -1,14 +1,13 @@
 # What to do, if you have an idea for a change
-There are two possibilities:
-* Textual with an issue: https://github.com/SIRI-CEN/SIRI/issues
-* Full formalized xsd change as a pull request
+Use the template to fill in a change request and send it by eMail to us. If you already have a pull request for the changes in the schema it is better. But perhaps you want to first consult with the SIRI WG, if the change has a chance to be accepted.
 
-Both methods are described below.
+We don't use the issues capabilities of GitHub currently.
 
 # How to prepare a change request
-* Make sure to check, that the change is not already in our issue pipeline: https://github.com/SIRI-CEN/SIRI/issues
+* Copy the template: https://public.3.basecamp.com/p/nK4pAcR1yqsY6CDm7drHZmS3
+* Make sure to check, that the change is not already in our pipeline (https://public.3.basecamp.com/p/pwE1d4xLg73t1nMHrT6wLWEJ)
 * Only pack one change in one pull request or CR document.
-
+* Send it to us (christophe.duquesne@aurigetech.com; bruns@vdv.de; Adrian.aeschbacher@sbb.ch)
 * Preferably we would like to get a full pull request that also works on the examples from you.
 * Open an issue, if you only can describe the problem. Also here a proposal for the solution is prefered. Sometimes an issue needs to be discussed in an early stage, then also an issue is the right way to start the conversation. Copy the structure of an existing issue. 
 * As we need to synchronize the documentation with the xsd, we certainly need an issue for that anyhow. In that issue at least a filled in CR template must be added. Additional files/data can be added as necessary.
@@ -18,16 +17,20 @@ Both methods are described below.
 * Read: https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwjIoLratc7kAhXjwAIHHaHpCfMQFjACegQIDBAG&url=https%3A%2F%2Fyangsu.github.io%2Fpull-request-tutorial%2F&usg=AOvVaw1pytuwEHL23Reyvoml2r6f
 * Make sure, that the xsd is validating after your changes
 * Make sure to have used the latest version for your changes.
-* Make sure the examples are also still valid. We will not accept pull requests that do not do that.
+* Make sure the examples are also still valid. We will not accept pull requests that do not do that and we will test automatically.
+* Use xmllint for pretty-printing it in the way we need (we will automatize this step very soon)
 
 # Process for the integration of a pull request
-* Travis will validate the requests
+* We will link the CR in basecamp to the pull request.
+* Travis will validate the requests (and in future also to the prettifying)
 * The different members of the SIRI subgroup will "vote" on the pull request. They can add comments and add themselves as reviewers and make the review.
 * If necessary an update must be provided by the author. This can also concern the issue in the documentation.
-* If the reviews are in favour someone of the core group will merge the request into the main branch and update the documentation at the same time. The documentation change is noted.
-
+* If the reviews are in favour someone of the core group will merge the request into the main branch and update the documentation of the standard (in Basecamp) at the same time. The documentation change is noted.
+* The excel in basecamp must be updated afterwards.
+* To avoid edit conflicts on the document, the document name is changed with _checkout, when it is away for editing by somebody. The note says, who has the document.
+ 
 # Documentation typos etc
-* Such non-conflicting non-XSD related manners are added as issues with a label "typo"
+* Such non-conflicting non-XSD related manners can be added as simple issues with a label "typo": https://github.com/SIRI-CEN/SIRI/issues
 
 # Minor releases and major releases
 * After a given number of change requests a new version is formed.
