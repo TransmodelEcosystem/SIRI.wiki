@@ -1,4 +1,4 @@
-## xmllint
+## Xmllint
 To harmonize the XML, XSD and WSDL-files they should always be treated with xmllint before integrating them. The following code shows an excerpt from a shell script doing exactly that:
 
 `#!/bin/bash
