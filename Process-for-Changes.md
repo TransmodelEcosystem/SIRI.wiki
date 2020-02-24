@@ -1,7 +1,7 @@
 ## Table of Contents  
 [What to do, if you have an idea for a change](#What-to-do,-if-you-have-an-idea-for-a-change)  
-[How to prepare a change request](#How to prepare a change request)  
-[Preparing a pull request](#Preparing a pull request)  
+[How to prepare a change request](#How-to-prepare-a-change-request)  
+[Preparing a pull request](#Preparing-a-pull-request)  
 [Process for the integration of a pull request](#Process-for-the-integration-of-a-pull-request)   
 [Documentation typos etc.](#Documentation-typos-etc.)  
 [Minor releases and major releases](#Minor-releases-and-major-releases)  
