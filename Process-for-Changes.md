@@ -8,6 +8,7 @@
 [Keeping the documentation and the xsd in sync](#xsd)  
 [Continuous integration with TravisCI](#travis)     
 
+
 <a name="idea"/>
 # What to do, if you have an idea for a change
 Use the template to fill in a change request and send it by eMail to us. If you already have a pull request for the changes in the schema it is better. But perhaps you want to first consult with the SIRI WG, if the change has a chance to be accepted.
