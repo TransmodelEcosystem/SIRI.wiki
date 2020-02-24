@@ -54,5 +54,6 @@ This means that a pull request is only merged, when at the same time the documen
 
 ## Continuous integration with TravisCI
 We will set up Travis: https://help.github.com/en/enterprise/2.17/admin/developer-workflow/continuous-integration-using-travis-ci
+
 When a branch is submitted as pull request this code is ran, and it it basically states if all tests work. This forces the user to make a commit regarding an XSD change and the appropriate XML example. The branch remains unmerged until the branch works against the continuous integration step.
  
