@@ -11,10 +11,10 @@ The script is executed with
 
 Bash can be used on a windows machine via Cygwin (see link below).
 
-# Tooling
-* Usage of xmllint: http://xmlsoft.org/xmllint.html
-* Download of xmllint: http://xmlsoft.org/downloads.html
-* Installation of xmllint: https://stackoverflow.com/questions/19546854/installing-xmllint
+# xmllint
+* Usage: http://xmlsoft.org/xmllint.html
+* Download: http://xmlsoft.org/downloads.html
+* Installation: https://stackoverflow.com/questions/19546854/installing-xmllint
 * Installation of Cygwin to use bash on windows: https://cygwin.com/install.html
 
 # TravisCI
