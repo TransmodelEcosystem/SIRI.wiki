@@ -11,10 +11,11 @@ The script is executed with
 
 Bash can be used on a windows machine via Cygwin (see link below).
 
-# XMLLint
-* Usage: http://xmlsoft.org/xmllint.html
-* Download: http://xmlsoft.org/downloads.html
-* Installation: https://stackoverflow.com/questions/19546854/installing-xmllint
+# Tooling
+* Usage of xmllint: http://xmlsoft.org/xmllint.html
+* Download of xmllint: http://xmlsoft.org/downloads.html
+* Installation of xmllint: https://stackoverflow.com/questions/19546854/installing-xmllint
+* Installation of Cygwin to use bash on windows: https://cygwin.com/install.html
 
-# Cygwin
-* https://cygwin.com/install.html
+# TravisCI
+The formatting with xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize xmllint or want to check/validate the changes themselves, they can use the xmllint-check script provided in the subfolder `[/.travis](https://github.com/haeckerbaer/SIRI/tree/development/.travis)`.
