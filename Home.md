@@ -7,7 +7,9 @@
 * SIRI schemas must be valid XSD files and have certain indentation.
 * SIRI schemas must validate the standard SIRI examples (that include all functional services).
 * SIRI elements, structures and types must follow certain naming conventions.
-* SIRI structures should be as flat as possible (no unnecessary nesting) and as complex as needed. As a rule of thumb: 
+* SIRI structures should be as flat as possible (no unnecessary nesting) and as complex as needed. 
+
+Examples: 
 * if a message usually contains multiple elements (of the same substructure), for example more than two ESTIMATED CALLs, encapsulate them in a list.
 * if a message usually contains a single element (of a certain substructure), but an arbitrary number is possible, then only set maxOccurs="unbounded" (and don't nest it further). An example is DEPARTURE STOP ASSIGNMENT. 
 
