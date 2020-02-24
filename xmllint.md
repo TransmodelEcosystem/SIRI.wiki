@@ -1,25 +1,20 @@
-To harmonize the XML, XSD and WSDL-files they should always be treated with xmllint before integrating them.
-`
-    $env:XMLLINT_INDENT = " "
-    get-childitem "C:\Users\ue71603\MG_Daten\Siri\2.0r" -recurse | where {$_.extension -eq ".xsd"} | % {
-    C:\Users\ue71603\MG_Tools\xmllint\bin\xmllint.exe --format  $_.FullName --output $_.FullName
-    }
-    get-childitem "C:\Users\ue71603\MG_Daten\Siri\2.0r" -recurse | where {$_.extension -eq ".xml"} | % {
-        C:\Users\ue71603\MG_Tools\xmllint\bin\xmllint.exe --format  $_.FullName --output $_.FullName
-    }
-    get-childitem "C:\Users\ue71603\MG_Daten\Siri\2.0r" -recurse | where {$_.extension -eq ".wsdl"} | % {
-         C:\Users\ue71603\MG_Tools\xmllint\bin\xmllint.exe --format  $_.FullName --output $_.FullName
-    }`
-# Example in PowerShell
+To harmonize the XML, XSD and WSDL-files they should always be treated with xmllint before integrating them. The following code shows an excerpt from a shell script doing exactly that:
 
-
-# Example in Linux
-`find . -name "*xsd" -type f | while read i; do XMLLINT_INDENT=" " 
-xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done find . -name "*xml" -type f | while read i; do > XMLLINT_INDENT=" " 
-xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done find . -name "*wsdl" -type f | while read i; do XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done
+`#!/bin/bash
+/usr/bin/find . -name "*.xsd" -type f | while read i; do XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done; /usr/bin/find . -name "*.xml" -type f | while read i; do XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done; /usr/bin/find . -name "*.wsdl" -type f | while read i; do XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"; mv "$i.pretty" "$i"; done;
+echo "finished formatting"
+xmllint --noout --schema xsd/siri.xsd examples/siri_exa_framework/*xml examples/siri_exm_CM/*xml examples/siri_exm_CT/*xml examples/siri_exm_ET/*xml examples/siri_exm_FM/*xml examples/siri_exm_GM/*xml examples/siri_exm_PT/*xml examples/siri_exm_SM/*xml examples/siri_exm_ST/*xml examples/siri_exm_SX/*xml examples/siri_exm_VM/*xml examples/siri_exu_capability/*xml examples/siri_exu_discovery/*xml
 `
+
+The script is executed with 
+`bash xmllint-check.sh`
+
+Bash can be used on a windows machine via Cygwin (see link below).
 
 # XMLLint
 * Usage: http://xmlsoft.org/xmllint.html
 * Download: http://xmlsoft.org/downloads.html
 * Installation: https://stackoverflow.com/questions/19546854/installing-xmllint
+
+# Cygwin
+* https://cygwin.com/install.html
