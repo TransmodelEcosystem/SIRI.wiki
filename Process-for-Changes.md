@@ -24,7 +24,7 @@ We don't use the issues capabilities of GitHub currently.
 * Reference the pull request in the issue and the issue in the conversation about the pull request
 
 ## Preparing a pull request
-* Read: https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwjIoLratc7kAhXjwAIHHaHpCfMQFjACegQIDBAG&url=https%3A%2F%2Fyangsu.github.io%2Fpull-request-tutorial%2F&usg=AOvVaw1pytuwEHL23Reyvoml2r6f
+* Read: https://yangsu.github.io/pull-request-tutorial/
 * Make sure, that the xsd is validating after your changes
 * Make sure to have used the latest version for your changes.
 * Make sure the examples are also still valid. We will not accept pull requests that do not do that and we will test automatically.
