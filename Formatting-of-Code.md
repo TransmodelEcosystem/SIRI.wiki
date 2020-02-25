@@ -18,4 +18,4 @@ Bash can be used on a windows machine via Cygwin (see link below).
 * Installation of Cygwin to use bash on windows: https://cygwin.com/install.html
 
 ## TravisCI
-The formatting with xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize xmllint or want to check/validate the changes themselves, they can use the xmllint-check script provided in the subfolder `[/.travis](https://github.com/haeckerbaer/SIRI/tree/development/.travis)`.
+The formatting with xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize xmllint or want to check/validate the changes themselves, they can use the xmllint-check script provided in the subfolder [/.travis](https://github.com/SIRI-CEN/SIRI/tree/integration/.travis).
