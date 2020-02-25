@@ -1,7 +1,7 @@
 ## [What is SIRI?](http://www.transmodel-cen.eu/standards/siri/)
 * The Standard Interface for Real-time Information describes how an interface, for example a REST API for exchange of SIRI messages over HTTP, must be implemented. 
 * How does the subscription mechanism work? 
-* What data must be transmitted for a certain use case, e.g. delay of a vehicle, cancellation of a journey or a situation (accident) at a certain stop that affects passengers?
+* What data must be transmitted per use case, e.g. delay of a vehicle, cancellation of a journey or a situation (accident) at a certain stop that affects passengers?
 
 ## [Formatting of Code / XML indentation](https://github.com/SIRI-CEN/SIRI/wiki/Formatting-of-Code)
 * SIRI schemas must be valid XSD files and have certain indentation.
