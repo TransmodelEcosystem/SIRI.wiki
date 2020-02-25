@@ -10,8 +10,8 @@
 * SIRI structures should be as flat as possible (no unnecessary nesting) and as complex as needed. 
 
 **Examples:**
-* If a message usually contains multiple elements (of the same substructure), for example more than two **EstimatedCall**s, encapsulate them in a list.
-* If a message usually contains a single element (of a certain substructure), but an arbitrary number is possible, then only set maxOccurs="unbounded" (and don't nest it further). An example is **DepartureStopAssignment**. 
+* If a message usually contains multiple elements (of the same substructure), for example more than two _EstimatedCall_s, encapsulate them in a list.
+* If a message usually contains a single element (of a certain substructure), but an arbitrary number is possible, then only set maxOccurs="unbounded" (and don't nest it further). An example is _DepartureStopAssignment_. 
 
 ## [Process of Changes](https://github.com/SIRI-CEN/SIRI/wiki/Process-for-changes)
 * I want to contribute to the SIRI standard and change/extend the schema. Where do I start and how should I proceed?
